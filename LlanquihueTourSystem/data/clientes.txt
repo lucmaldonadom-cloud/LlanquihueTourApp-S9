@@ -1,0 +1,3 @@
+# Nombre, RutNum, DV, Calle, Numero, Comuna, Email, Telefono
+Ana Salas, 18222333, 5, Calle Baquedano, 45, Llanquihue, ana.salas@gmail.com, +56911223344
+Roberto Gomez, 14555666, 7, Av. Philippi, 210, Frutillar, roberto.g@gmail.com, +56955667788
